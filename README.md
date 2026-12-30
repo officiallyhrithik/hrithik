@@ -1,4 +1,4 @@
-<h1 align="center">Hey 👋 I'm Hrithik</h1>
+<h1 align="center">Heii,Hrithik</h1>
 
 <h3 align="center">
 Student Developer • Java • Python • Web
@@ -10,7 +10,7 @@ Student Developer • Java • Python • Web
 
 ---
 
-## 🚀 Just me!
+## me??
 
 🎓 Student Developer  
 💻 Learning Python, Java & SQL  
@@ -31,7 +31,7 @@ Student Developer • Java • Python • Web
 
 ---
 
-## 📌 Currently Working On
+## Working On📌
 
 - 🌐 Personal Portfolio
 - 🐍 Python Projects
@@ -41,7 +41,7 @@ Student Developer • Java • Python • Web
 
 ---
 
-## 📊 GitHub Stats
+## Stats!
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mithrithik3027&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -63,4 +63,4 @@ Student Developer • Java • Python • Web
 
 ---
 
-<h3 align="center">⚡ Code • Create • Learn • Repeat ⚡</h3>
+<h3 align="center"> Code • Create • Learn • Repeat </h3>
